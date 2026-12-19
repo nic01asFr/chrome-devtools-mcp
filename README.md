@@ -1,3 +1,5 @@
+> **Fork** de / of [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp). Fiche dans le catalogue de nic01asFr / Catalogue entry: [français](https://nic01asfr.github.io/projets/#p-chrome-devtools-mcp) · [English](https://nic01asfr.github.io/en/projets/#p-chrome-devtools-mcp).
+
 # Chrome DevTools for agents
 
 [![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp)
